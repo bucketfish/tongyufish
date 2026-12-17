@@ -104,7 +104,7 @@
 
         <p>I design and develop <strong>games</strong>, <strong>websites</strong>, and <strong>visual identities</strong>, then bring them to life through <strong>in-person events</strong> :)</p>
 
-        <p>Previously, I worked at <a href="https://hackclub.com" target="_blank" rel="noopener">Hack Club</a>, designing programs in partnership with GitHub, NASA, and AMD. My work has also been recognized by Apple.</p>
+        <p>I’m also at <a href="https://hackclub.com" target="_blank" rel="noopener">Hack Club</a>, designing programs in partnership with GitHub, NASA, and AMD. My work has also been recognized by Apple.</p>
 
         <p>I'm currently studying <strong>Cognitive Science at UCLA</strong>. Say hi at <a href="mailto:tongyu@ucla.edu">tongyu@ucla.edu</a>!</p>
       </div>
